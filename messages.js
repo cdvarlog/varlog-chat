@@ -12,5 +12,5 @@ export function addMessage(messages, text, time) {
 }
 
 export function messageInfo(message) {
-  return "";
+  return message.time;
 }
