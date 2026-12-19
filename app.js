@@ -1,5 +1,6 @@
 import { conversation } from "./conversation.js";
 import { addMessage, messageInfo } from "./messages.js";
+import { addVoiceMessage, setupVoiceButton } from "./voice.js";
 
 const list = document.querySelector("#messages");
 const composer = document.querySelector("#composer");
@@ -37,6 +38,11 @@ composer.addEventListener("submit", (event) => {
   event.preventDefault();
   messages = addMessage(messages, input.value, now());
   input.value = "";
+  render();
+});
+
+setupVoiceButton(document.querySelector("#voice"), (seconds) => {
+  messages = addVoiceMessage(messages, seconds, now());
   render();
 });
 

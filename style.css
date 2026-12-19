@@ -119,6 +119,10 @@ button[type="submit"] {
   background: var(--accent);
 }
 
+button.recording {
+  background: #c9262b;
+}
+
 :focus-visible {
   outline: 2px solid #b48cff;
   outline-offset: 2px;
