@@ -28,7 +28,7 @@ header,
 form {
   display: flex;
   align-items: center;
-  gap: 14px;
+  gap: 16px;
   padding: 18px 24px;
 }
 
