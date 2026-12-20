@@ -1,4 +1,6 @@
 export function addMessage(messages, text, time) {
+  if (text.trim() === "") return messages;
+
   return [
     ...messages,
     {
@@ -11,5 +13,5 @@ export function addMessage(messages, text, time) {
 }
 
 export function messageInfo(message) {
-  return message.status;
+  return message.time + " " + message.status;
 }
