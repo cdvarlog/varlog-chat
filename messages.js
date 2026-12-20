@@ -7,10 +7,11 @@ export function addMessage(messages, text, time) {
       from: "me",
       text,
       time,
+      status: "✓",
     },
   ];
 }
 
 export function messageInfo(message) {
-  return message.time;
+  return message.time + " " + message.status;
 }
