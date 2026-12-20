@@ -1,6 +1,6 @@
 export function addMessage(messages, text, time) {
   if (text.trim() === "") return messages;
-
+  
   return [
     ...messages,
     {
