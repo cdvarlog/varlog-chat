@@ -14,3 +14,7 @@ npm run dev
 Mesajını yaz ve **Gönder**'e bas. Sesli mesaj için **Ses kaydet** düğmesini kullan.
 
 > Bu bir öğrenme projesidir. Mesajlar bir sunucuya gönderilmez, ses kaydı da temsilidir.
+
+## Test
+
+npm test
